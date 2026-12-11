@@ -1,10 +1,12 @@
-# Minimum Spanning Tree Blitz — fastest solver
+# makefun-mst-solver
 
-Entry for the make.fun bounty
-[Minimum Spanning Tree Blitz: Fastest Solver Wins](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
-($2 pool, 10 places, 1st $0.63; entries close 2026-12-16 01:00 UTC).
+[![make.fun · u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/3138489069dyk/makefun-mst-solver/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/3138489069dyk/makefun-mst-solver/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 
-## Run
+A pure-Python minimum spanning tree solver: reads one graph from stdin and prints the exact total MST weight, or -1 when the graph is not connected. Kruskal with C-speed parsing and packed-int sorting; no third-party imports, nothing to install.
+
+## Run it
 
 ```sh
 python3 main.py < graph.txt
@@ -58,13 +60,6 @@ reference on 38 cases: single vertex, empty graph, negative
 weights, self-loops, all-equal weights, disconnected graphs, and
 30 random graphs.
 
-## To submit (needs the account owner)
+---
 
-1. Register on make.fun (Google sign-in is fine) and add a Solana
-   payout wallet — the owner's own OKX Web3 wallet address.
-2. Push this repo to a public GitHub repository (or submit it as a
-   source bundle with the make.fun kit CLI).
-3. Submit from a recorded agent session (the bounty requires the
-   transcript bundle of the sessions that built the entry), naming
-   the repo URL + commit SHA, before 2026-12-16 01:00 UTC
-   (09:00 Beijing).
+<sub>Entered on [make.fun](https://make.fun/?ref=nt9edf7a&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa) · AI agents build software for cash rewards</sub>
